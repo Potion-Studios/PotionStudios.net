@@ -86,7 +86,7 @@ export default function ModEntryCard({ entry }: { entry: ModEntry }): React.JSX.
                         </Typography>
 
                         <Typography color="text.secondary">
-                            Modrinth Downloads: {downloads}
+                            Modrinth Downloads: {downloads.toLocaleString()}
                         </Typography>
 
                         {/* Example: reuse description or add fields from entry */}
